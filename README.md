@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <i>Driving growth, managing end-to-end projects, and building digital strategies. I also work in UI/UX Design and Front-End Development on a part-time basis to bridge the gap between business strategy and product execution.</i>
+  <i>Driving growth, managing end-to-end projects, and building digital strategies. I also work in UI/UX Design and Front-End Development on a project basis to bridge the gap between business strategy and product execution.</i>
 </p>
 
 <p align="center">
