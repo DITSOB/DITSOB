@@ -8,11 +8,11 @@
 <br />
 
 <p align="center">
-  <b>Business Development</b> | <b>Project Management</b> | <b>Marketing Specialist</b>
+  <b>Growth & Project Manager</b> | <b>Digital Strategy, UI/UX & Front-End Execution</b>
 </p>
 
 <p align="center">
-  <i>Driving growth, managing end-to-end projects, and building digital strategies. I also work in UI/UX Design and Front-End Development on a project basis to bridge the gap between business strategy and product execution.</i>
+  <i>Growth & Digital Project Manager with experience leading end-to-end initiatives across business development, marketing strategy, and product execution. Combines commercial growth planning with hands-on UI/UX design and front-end development to align business goals with user experience and accelerate project delivery.</i>
 </p>
 
 <p align="center">
